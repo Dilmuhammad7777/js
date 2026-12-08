@@ -1,0 +1,183 @@
+*{
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+    text-decoration: none;
+    list-style: none;
+}
+.contarner{
+    max-width: 1400px;  
+}
+nav,ul{
+    display: flex;
+    justify-content: space-between;
+    flex-wrap: wrap;
+    gap: 20px;
+    
+}
+.qq{
+    width: 1400px;
+}
+nav,ul,li,a{
+    padding: 15px 15px;
+
+}
+.pp{
+    background-color: orange;
+    width: 117px;
+    height: 55px;
+    gap: 8px;
+    angle: 0 deg;
+    opacity: 1;
+    padding-top: 14px;
+    padding-right: 34px;
+    padding-bottom: 14px;
+    padding-left: 34px;
+    border-radius: 8px;
+
+}
+.btn{
+    display: flex;
+    align-items:center;
+}
+.dd{
+    width: 67;
+    height: 27;
+    angle: 0 deg;
+    opacity: 1;
+    background-color: white;
+    font-family: Be Vietnam Pro;
+    font-weight: 400;
+    font-style: Regular;
+    font-size: 18px;
+    leading-trim: NONE;
+    line-height: 150%;
+    letter-spacing: 0%;
+}
+.ppp{
+    width: 117px;
+    height: 55px;
+    gap: 8px;
+    angle: 0 deg;
+    opacity: 1;
+    padding-top: 14px;
+    padding-right: 34px;
+    padding-bottom: 14px;
+    padding-left: 34px;
+    border-radius: 8px;
+
+}
+.Hero{
+    width: 965px;
+    height: 337px;
+    top: 274px;
+    left: 479px;
+    gap: 60px;
+    padding-left: 500px;
+
+}
+.ll{
+    display: flex;
+    justify-content: center;
+    gap: 10px;
+}
+.cc{
+    width: 50px;
+    height: 50px;
+}
+.ff{
+    display: flex;
+    justify-content: center;
+}
+.gg{
+    display: flex;
+    justify-content: center;
+}
+.bb{
+    display: flex;
+    justify-content: space-between;
+    gap: 20px;
+}
+.hh{
+    max-width: 800px;
+}
+.box{
+    max-width: 400px;
+}
+.nn{
+    display: flex;
+    justify-content: end;
+}
+.case{
+    display: flex;
+    justify-content: center;
+    flex-wrap: wrap;
+    gap: 50px;
+    max-width: 1400px;
+}
+.box1{
+    max-width: 400px;
+}
+.zz{
+    display: flex;
+    justify-content: space-between;
+}
+.kk{
+    width: 400px;
+    background-color: rgb(181, 176, 176);
+    color: black;
+}
+.case1{
+    display: flex;
+    justify-content: center;
+    flex-wrap: wrap;
+    gap: 50px;
+    max-width: 1200px;
+}
+.case2{
+    display: flex;
+    justify-content: center;
+    flex-wrap: wrap;
+    gap: 50px;
+    max-width: 1200px;
+    
+}
+.boxx{
+    max-width: 400px;
+    background-color: aliceblue;
+
+}
+h1{
+    display: flex;
+    justify-content: center;
+}
+
+.im{
+    display: flex;
+    justify-content: center;
+    gap: 20px;
+}
+.mm{
+    color: blue;
+}
+.mm:hover{
+    color: rgb(255, 94, 0);
+}
+.x{
+       width: 1920px;
+height: 472px;
+gap: 220px;
+angle: 0 deg;
+opacity: 1;
+padding-top: 100px;
+padding-right: 162px;
+padding-bottom: 30px;
+padding-left: 162px;
+top: 3645px;
+display: flex;
+
+}
+.vv{
+    display: flex;
+    gap: 10px;
+}
